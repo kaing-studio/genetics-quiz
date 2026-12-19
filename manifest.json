@@ -1,0 +1,17 @@
+{
+  "name": "医学遗传学错题集 · 主动回忆自测台",
+  "short_name": "遗传错题",
+  "description": "医学遗传学考纲13章选择题自测台，支持间隔复测、薄弱专攻与双端云同步",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#4c4694",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
